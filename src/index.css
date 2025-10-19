@@ -1,0 +1,21 @@
+body{
+ 
+   background-color: black;
+   font-family: 'MyFont', sans-serif;
+}
+:root{
+
+  
+  
+}
+.main-text{
+  
+
+}
+
+@font-face {
+  font-family: 'MyFont';
+  src: url('./assets/GothamMedium.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}

@@ -1,0 +1,56 @@
+
+.main-text{
+    font-size: 150px;
+    
+}
+.container{
+    height: 400px;
+    flex-grow: 1;
+    display: flex;
+    
+    justify-content: center;
+    
+    
+}
+
+.background{
+    position:absolute;
+    
+
+    
+    
+}
+.texto{
+    position: absolute;
+}
+:body{
+    display: flex;
+    
+}
+.box1{
+    margin-right: 100px;
+    
+}
+.box2{
+    
+}
+
+.topBar{
+    position:absolute;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    background-color: azure;
+    width: 300px;
+    top: 5%;
+    border-radius: 10px;
+    padding: 5px;
+    
+    
+    
+
+}
+.item{
+    
+}
